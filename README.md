@@ -1,3 +1,14 @@
+> **FORK NOTICE (azjhf-dev)**
+>
+> This is a read-only reference fork of [rushiranpise/Shizuku-Next](https://github.com/rushiranpise/Shizuku-Next), a community fork of thedjchi/Shizuku (itself a fork of RikkaApps/Shizuku, which went closed-source).
+>
+> - **Upstream:** rushiranpise/Shizuku-Next
+> - **Pinned upstream version:** v14.0.43-next (release published 2026-12-05, fetched 2026-12-09)
+> - **Why this fork exists:** Ash's reference copy. A code audit of the fork (Dec 2026) found no malicious code, no telemetry and an auditable release pipeline; verdict was **clean, install with restrictions** (fast-moving, one-author, heavy AI-generated code; module ecosystem is unsigned; banking-app detection possible). No code is modified here; only this notice was added to the README.
+> - **Install rules from the audit:** start via wireless ADB (not system-UID/root); grant only read modules; accessibility only if needed; uninstall official/thedjchi Shizuku first and verify signature attestation; expect possible banking-app detection.
+
+---
+
 <div align="center">
 
 <img src="docs/logo.png" width="132" alt="Shizuku Next">
